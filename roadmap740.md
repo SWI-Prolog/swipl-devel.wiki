@@ -8,7 +8,9 @@ I have the following issues on the roadmap to 7.4.x:
       This following the [style recommendations](https://arxiv.org/pdf/0911.2899.pdf).
     - [#186](../issues/186) Move cut to a separate line?
     - [#187](../issues/187) Change indentation style of the C code.  
-  - SSL is in flux.  Can we find a good `freeze' point?
+  - SSL is in flux.  Can we find a good 'freeze' point?
+  
+  **MT**: I consider the current state (plus currently pending initialization patches and fixes for any issues that are found in the remaining time) an excellent basis for a stable release. The current version includes dozens of fixes (timeouts, garbage collection, updated examples and documentation), new features (SNI, `close_notify/1`, keys and certificates as strings) and compiles also with&nbsp;OpenSSL 1.1.0, enabling new ciphers and curves for better security, including ChaCha20-Poly1305 and&nbsp;X25519. There are currently no pressing remaining issues. New functionality will be added in the next development line.
   - [#188](../issues/188) The atomic clause reload scheme poses problems for particular
     term-expansion techniques.  Can/must we fix this before 7.4.0?
     How?
