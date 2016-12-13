@@ -1,0 +1,1 @@
+# Welcome to the SWI-Prolog development wiki
