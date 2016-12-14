@@ -15,7 +15,7 @@ I have the following issues on the roadmap to 7.4.x:
     term-expansion techniques.  Can/must we fix this before 7.4.0?
     How?
   - [#48](/SWI-Prolog/packages-semweb/issues/48) Use atom-GC style tables for RDF (performance, less memory
-    overhead, way simpler and thus more reliable).
+    overhead, way simpler and thus more reliable) **JW** *More complicated than expected.  Not for 7.4.0*.
 
 Of course, there is a lot more we all want. Most should move to the new
 7.5.x development line. Some ideas:
