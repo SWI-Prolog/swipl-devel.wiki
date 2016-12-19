@@ -10,7 +10,7 @@ I have the following issues on the roadmap to 7.4.x:
     - [#187](../issues/187) Change indentation style of the C code.  
   - SSL is in flux.  Can we find a good 'freeze' point?
   
-  **MT**: I consider the current state (plus fixes for any issues that are found in the remaining time) an excellent basis for a stable release. The current version includes dozens of fixes (timeouts, garbage collection, socket handling, updated examples and documentation), new features (forward secrecy, SNI, `close_notify/1`, keys and certificates as strings) and compiles also with&nbsp;OpenSSL 1.1.0, enabling new ciphers and curves for better security, including ChaCha20-Poly1305 and&nbsp;X25519. There are currently no pressing remaining issues. New functionality will be added in the next development line.
+  **MT**: I consider the current state (plus fixes for any issues that are found in the remaining time) an excellent basis for a stable release. The current version includes dozens of corrections (to timeouts, garbage collection, socket handling, examples and documentation), new features (forward secrecy, SNI, `close_notify/1`, multiple types of certificates allowing dual-stack RSA/ECDSA authenticated servers) and compiles also with&nbsp;OpenSSL 1.1.0, enabling new ciphers and curves for better security, including ChaCha20-Poly1305 and&nbsp;X25519. There are currently no pressing remaining issues. New functionality will be added in the next development line.
   - [#188](../issues/188) The atomic clause reload scheme poses problems for particular
     term-expansion techniques.  Can/must we fix this before 7.4.0?
     How?
