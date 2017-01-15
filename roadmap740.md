@@ -5,9 +5,13 @@ I have the following issues on the roadmap to 7.4.x:
 
   - Layout changes
     - [#186](../issues/186) Change indentation of all Prolog files to 4 and use spaces.
-      This following the [style recommendations](https://arxiv.org/pdf/0911.2899.pdf).
-    - [#186](../issues/186) Move cut to a separate line?
-    - [#187](../issues/187) Change indentation style of the C code.  
+      This following the [style recommendations](https://arxiv.org/pdf/0911.2899.pdf). **DONE**
+    - [#186](../issues/186) Move cut to a separate line? **DONE**
+    - [#187](../issues/187) Change indentation style of the C code.  [**JW:** After discussion with Keri
+      I have decided to abandon this idea.  Changes are as likely to make people unhappy as they are to
+      make people happy, while such reformatting will break `git diff` and `git blame` even if `-b`/`-w`
+      are used.  I have added `scripts/indent.sh` that reformats C code to SWI-Prolog's conventions based
+      on `clang-format`. ]
   - SSL is in flux.  Can we find a good 'freeze' point?
   
   **MT**: I consider the current state (plus fixes for any issues that are found in the remaining time) an excellent basis for a stable release. The current version includes dozens of corrections (to timeouts, garbage collection, socket handling, examples and documentation), new features (forward secrecy, SNI, truncation attack mitigation, multiple certificates, optional certificates, new&nbsp;hooks that allow hot&nbsp;swapping certificates) and compiles also with&nbsp;OpenSSL 1.1.0, enabling new ciphers and curves for better security, including ChaCha20-Poly1305 and&nbsp;X25519. The new `library(crypto)` subsumes existing hash libraries with a uniform interface, and contains further predicates related to authentication and encryption.
